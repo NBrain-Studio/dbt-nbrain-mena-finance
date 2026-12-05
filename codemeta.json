@@ -1,0 +1,33 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "dbt-nbrain-mena-finance: Cross-Warehouse dbt & DuckDB SQL Macros for MENA Tax & E-Invoicing",
+  "description": "Official dbt package & DuckDB SQL macro suite auditing Saudi ZATCA VAT numbers, UAE Peppol 0235 TINs, Egypt ETA RINs, Jordan JoFotara TINs, and 2/3-decimal MENA VAT arithmetic across DuckDB, Postgres, BigQuery & Snowflake.",
+  "codeRepository": "https://github.com/NBrain-Studio/dbt-nbrain-mena-finance",
+  "programmingLanguage": "SQL",
+  "license": "https://spdx.org/licenses/MIT",
+  "version": "1.0.0",
+  "keywords": [
+    "dbt",
+    "duckdb",
+    "zatca",
+    "pint-ae",
+    "jofotara",
+    "mena-finance",
+    "sql-macros",
+    "nbrain"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0005-5836-2631",
+      "givenName": "Nadeem Mohamed",
+      "familyName": "Badr El-Din",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "NBrain Unified Ecosystem (nbra.in)",
+        "url": "https://nbra.in/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "projectTitle": "dbt-nbrain-mena-finance: Cross-Warehouse dbt & DuckDB SQL Macros for MENA Tax & E-Invoicing",
+  "description": "Official dbt package & DuckDB SQL macro suite auditing Saudi ZATCA VAT numbers, UAE Peppol 0235 TINs, Egypt ETA RINs, Jordan JoFotara TINs, and 2/3-decimal MENA VAT arithmetic across DuckDB, Postgres, BigQuery & Snowflake.",
+  "folders": [
+    "src",
+    "macros",
+    "docs",
+    "paper"
+  ],
+  "excludeFolders": [
+    "dist",
+    "__pycache__"
+  ],
+  "rules": [
+    "Always use exact Decimal arithmetic (2 decimals for SAR/AED/EGP, 3 decimals for JOD/BHD/OMR/KWD).",
+    "Never transmit private invoice payloads to third-party endpoints."
+  ]
+}
